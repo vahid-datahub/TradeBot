@@ -1,0 +1,50 @@
+{
+  "observations": 5615,
+  "configurations": 1000,
+  "eligible": 717,
+  "date_ranges": {
+    "train": [
+      "2011-08-18",
+      "2020-11-06"
+    ],
+    "validation": [
+      "2020-11-07",
+      "2023-12-04"
+    ],
+    "test": [
+      "2023-12-05",
+      "2026-12-31"
+    ]
+  },
+  "cost_bps_per_side": 10,
+  "selected": [
+    "breakout",
+    123,
+    0.003
+  ],
+  "selection": "validation Sharpe minus twice drawdown, minimum 10 train and 5 validation entries",
+  "train": {
+    "return": 210.81365588063971,
+    "max_drawdown": 0.7039305058093823,
+    "sharpe": 1.3153513231109573,
+    "entries": 16
+  },
+  "validation": {
+    "return": 3.287665013116209,
+    "max_drawdown": 0.2520827003870928,
+    "sharpe": 1.4385070458590565,
+    "entries": 6
+  },
+  "test": {
+    "return": 0.4216301570128729,
+    "max_drawdown": 0.2980715146271541,
+    "sharpe": 0.571481411207063,
+    "entries": 7
+  },
+  "test_buy_and_hold": {
+    "return": 0.1878128069527638,
+    "max_drawdown": 0.6550533961901095,
+    "sharpe": 0.35788752062071477,
+    "entries": 1
+  }
+}
